@@ -348,16 +348,16 @@
                         <input
                             type="range"
                             id="input-cost"
-                            min="3.0"
-                            max="10.0"
-                            value="5.50"
-                            step="0.50"
+                            min="0.07"
+                            max="0.17"
+                            value="0.12"
+                            step="0.01"
                             class="w-full h-2 bg-emerald-100 rounded-lg accent-emerald-600 cursor-pointer"
                         >
                         <div class="flex justify-between items-center text-xs text-slate-500">
-                            <span>R$ 3,00/kg</span>
-                            <span id="label-cost" class="font-bold text-emerald-700 text-sm sm:text-base">R$ 5,50/kg</span>
-                            <span>R$ 10,00/kg</span>
+                            <span>R$ 0,07/kg</span>
+                            <span id="label-cost" class="font-bold text-emerald-700 text-sm sm:text-base">R$ 0,12/kg</span>
+                            <span>R$ 0,17/kg</span>
                         </div>
                     </div>
 
@@ -385,7 +385,7 @@
                     <!-- Premissas da simulação -->
                     <div class="p-4 bg-emerald-50/80 rounded-xl border border-emerald-200/80 text-xs text-emerald-950 space-y-1.5 leading-relaxed">
                         <p class="font-bold text-emerald-900">Premissas de Cálculo Anual:</p>
-                        <p>• <strong class="font-semibold">Economia em Aterro:</strong> Volume anual (kg) × Custo em aterro (R$/kg).</p>
+                        <p>• <strong class="font-semibold">Economia em Aterro:</strong> Volume anual (kg) × Custo em aterro (R$/kg). Faixa de referência: R$ 68 a R$ 166 por tonelada (editais municipais de 2025), ou R$ 0,07 a R$ 0,17 por kg; substitua pelo custo realmente contratado pela unidade.</p>
                         <p>• <strong class="font-semibold">Receita Cooperativa:</strong> <strong class="font-semibold">R$ 0,65/kg</strong> de papelão reciclável.</p>
                         <p>• <strong class="font-semibold">CO₂ Evitado:</strong> <strong class="font-semibold">~0,50 kg CO₂</strong> por kg de papelão reciclado.</p>
                         <p>• <strong class="font-semibold">Árvores Salvas:</strong> <strong class="font-semibold">~17 árvores</strong> por tonelada (1.000 kg).</p>
@@ -1084,7 +1084,7 @@
             const costInput = document.getElementById('input-cost');
             if (volumeInput && costInput) {
                 volumeInput.value = 300;
-                costInput.value = 5.50;
+                costInput.value = 0.12;
                 const carbonInput = document.getElementById('input-carbon');
                 if (carbonInput) carbonInput.value = 33;
                 updateSimulation();
